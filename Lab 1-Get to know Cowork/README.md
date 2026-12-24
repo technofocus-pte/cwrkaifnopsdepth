@@ -1,6 +1,5 @@
 # Lab 1 — Get to know Cowork
 
-> **Day 1 · Lab 1 of 6** · [All labs](../README.md) · [Lab 2 →](../lab-02-build-a-skill/README.md)
 
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
