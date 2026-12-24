@@ -1,7 +1,5 @@
 # Lab 3 — Build a Learning Management plugin
 
-> **Day 1 · Lab 3 of 6** · [← Lab 2](../lab-02-build-a-skill/README.md) · [All labs](../README.md) · [Lab 4 →](../lab-04-credit-estimator/README.md)
-
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
 | 1 | 300 | Delivery consultant / maker | 30 minutes | Cowork → **Plugins**, Microsoft Learn MCP server, OneDrive |
@@ -294,7 +292,6 @@ If anything differs, ask Cowork in the same task to fix that item and re-zip. To
 
 ## Sources
 
-- Boot camp Day 1 deck (plugin lablet prompt, plugin structure, design checklist)
 - Microsoft Learn — [Build plugins for Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugin-development)
 - Microsoft Learn — [Manage plugins for Copilot Cowork](https://learn.microsoft.com/en-us/copilot/cowork/cowork-manage-plugins)
 - Microsoft Learn — [Microsoft Learn MCP Server](https://learn.microsoft.com/en-us/training/support/mcp)
