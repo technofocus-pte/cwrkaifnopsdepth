@@ -1,7 +1,5 @@
 # Lab 2 — Turn repeatable work into a skill
 
-> **Day 1 · Lab 2 of 6** · [← Lab 1](../lab-01-get-to-know-cowork/README.md) · [All labs](../README.md) · [Lab 3 →](../lab-03-build-a-plugin/README.md)
-
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
 | 1 | 200 | Delivery consultant / maker | 30 minutes | Cowork → **+** → Plugins, OneDrive |
@@ -618,5 +616,5 @@ Choose the change that matches your test results:
 
 ## Sources
 
-- Boot camp Day 1 deck (skills session: anatomy, determinism dial, quality bar, versioning)
+
 - Microsoft Learn — [Use Copilot Cowork: Create custom skills](https://learn.microsoft.com/en-us/copilot/cowork/use-cowork)
