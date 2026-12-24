@@ -324,6 +324,3 @@ Cowork runs this as a multi-step task, usually in 2–3 minutes. Watch for:
 - [ ] Delete the two lab drafts in Outlook, or leave them unsent.
 - [ ] Optionally delete the lab plan in Planner after the session.
 
-## Sources
-
-- Microsoft lab "Cowork Hands-On" ([microsoft/mcs-labs](https://github.com/microsoft/mcs-labs), `labs/cowork-hands-on`): steps, prompts and screenshots
