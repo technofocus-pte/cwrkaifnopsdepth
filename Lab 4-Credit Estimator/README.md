@@ -1,6 +1,5 @@
 # Lab 4 — Forecast usage with the Copilot Credit Estimator
 
-> **Day 2 · Lab 4 of 6** · [← Lab 3](../lab-03-build-a-plugin/README.md) · [All labs](../README.md) · [Lab 5 →](../lab-05-cost-management/README.md)
 
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
@@ -180,7 +179,5 @@ At 50% active users the pilot total falls to **568,000** credits ($5,680) before
 
 ## Sources
 
-- Boot camp Day 2 deck (FinOps I: credit inputs, task types and credit ranges, two estimation approaches, value measurement starter kit)
-- [Copilot Credit Estimator](https://aka.ms/CopilotCreditsEstimator)
 - Microsoft Learn — [Manage Copilot Credits](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-credits) (per-user minimum)
 - Microsoft Learn — [Credit usage for Microsoft Copilot Cowork tasks](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-cost)
