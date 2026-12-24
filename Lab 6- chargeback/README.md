@@ -1,7 +1,5 @@
 # Lab 6 — Allocate Cowork cost with the Chargeback web app
 
-> **Day 2 · Lab 6 of 6** · [← Lab 5](../lab-05-cost-management/README.md) · [All labs](../README.md)
-
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
 | 2 | 200 | FinOps / finance business partner | 30 minutes | Cowork Chargeback web app (Copilot Analytics Hub) |
@@ -181,6 +179,5 @@
 
 ## Sources
 
-- Boot camp Day 2 deck (Cowork value reporting: hands-on activity)
 - Cowork Chargeback app source and synthetic demo data — [microsoft/Analytics-Hub](https://github.com/microsoft/Analytics-Hub) (MIT licence)
 - Expected figures were calculated from the two lab files.
