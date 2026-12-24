@@ -1,7 +1,5 @@
 # Lab 5 — Govern spend in Cost management (Microsoft 365 admin center)
 
-> **Day 2 · Lab 5 of 6** · [← Lab 4](../lab-04-credit-estimator/README.md) · [All labs](../README.md) · [Lab 6 →](../lab-06-chargeback/README.md)
-
 | Day | Level | Persona | Duration | Tool |
 |-----|-------|---------|----------|------|
 | 2 | 300 | IT admin / FinOps practitioner | 35 minutes | Microsoft 365 admin center → Copilot → Cost management |
